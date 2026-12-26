@@ -29,6 +29,7 @@ A curated list of awesome patent information sources, libraries, software and re
 ## Unofficial API's and Libraries
 - [Patent Client](https://patent-client.readthedocs.io/en/latest/) - Single python library for querying most USPTO official API's
 - [Google Patents Public Data](https://console.cloud.google.com/marketplace/product/google_patents_public_datasets/google-patents-public-data) - US Publication data in a BigQuery database that supports complex SQL-style queries, and exports to common data science formats
+- [IPtorch](https://iptorch.com/agents) - Prior-art search and claim charts for mechanical patents over HTTP or MCP, on US grants from 1976 and EP publications from December 1978
 
 ## Blogs
  - [PatentlyO Blog](https://patentlyo.com/) - Scholarly and timely analysis of recent developments in patent law
