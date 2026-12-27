@@ -19,6 +19,7 @@ A curated list of awesome patent information sources, libraries, software and re
 
 ## Unofficial Resources
 - [RECAP Federal Courts](https://www.courtlistener.com/recap/) - Free access to certain PACER data
+- [IPtorch](https://iptorch.com/) - Mechanical patent prior-art search, element-by-element claim charts, and a free public remote MCP connector for US (1976+) and EP (1978+) patents
 
 ## USPTO API's
 
